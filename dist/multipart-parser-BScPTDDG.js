@@ -1,4 +1,4 @@
-import { a as FormData, F as File } from './main-BU8QFOno.js';
+import { F as FormData, a as File } from './main-UhnKd8UR.js';
 import 'os';
 import 'crypto';
 import 'fs';
@@ -18,16 +18,17 @@ import 'node:querystring';
 import 'node:events';
 import 'node:diagnostics_channel';
 import 'node:util';
-import 'node:tls';
-import 'node:buffer';
 import 'node:zlib';
 import 'node:perf_hooks';
 import 'node:util/types';
 import 'node:worker_threads';
 import 'node:crypto';
 import 'node:sqlite';
-import 'node:url';
+import 'node:buffer';
+import 'node:tls';
+import 'node:stream/web';
 import 'node:async_hooks';
+import 'node:url';
 import 'node:console';
 import 'node:fs/promises';
 import 'node:path';
@@ -471,4 +472,4 @@ async function toFormData(Body, ct) {
 }
 
 export { toFormData };
-//# sourceMappingURL=multipart-parser-CeUcH6XF.js.map
+//# sourceMappingURL=multipart-parser-BScPTDDG.js.map
